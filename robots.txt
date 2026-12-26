@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ndl1602.github.io/ndl/sitemap.xml
